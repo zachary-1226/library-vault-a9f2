@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "library-vault-a9f2"
+version = "1.0.0"
+description = "A lightweight and reliable Library Management System for private local operations."
+authors = ["Zachary <zachary@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+django = ">=3.1.5"
+pillow = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

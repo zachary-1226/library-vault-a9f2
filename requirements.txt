@@ -1,0 +1,4 @@
+Django>=3.1.5
+Pillow
+sqlite3-to-mysql
+openpyxl
